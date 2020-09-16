@@ -1,8 +1,8 @@
-### Required parameters
+### Required arguments
 `-input=yourfile.laz`
 Input file with relative or absolute filepath (or folder with multiple files)
 
-### Optional parameters
+### Optional arguments
 `-importformat=LAZ`
 Supported import formats: LAZ, LAS). Default is LAS/LAZ
 
