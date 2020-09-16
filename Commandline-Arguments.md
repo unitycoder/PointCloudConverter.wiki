@@ -21,7 +21,7 @@ If tile has less points than this value, that tile is discarded. Good for removi
 `-scale=0.1`
 Scale point cloud values into (Unity) Meters. Default is off
 
-`-flip=true`
+`-swap=true`
 Swaps Z and Y values, since unity Y is up. Default is true
 
 `-pack=false`
