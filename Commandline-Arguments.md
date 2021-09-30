@@ -46,5 +46,8 @@ For batch processing, parse only this many files. (good for testing batch proces
 `-randomize=true`
 Randomize point indexes, to use Dynamic resolution. Default is true (Always enabled for v3)
 
+`-offset=true`
+Automatic offset to near 0,0,0 (otherwise points are too far to display, enabled by default. It works by taking the first point coordinate and subtracting that from all point coordinates)
+
 `-?`
 Display help
