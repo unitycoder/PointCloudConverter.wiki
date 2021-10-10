@@ -29,7 +29,7 @@ Packs color values, improves performance in viewer (but can cause lower precisio
 Requires using special packed material&shader in viewer. Default is false
 
 `-packmagic=64`
-Optional color packing adjustment integer. Increase this value is you have large tiles and notice precision issues in colors. Default is 64
+Optional color packing adjustment integer. Increase this value is you have large tiles and notice precision issues in colors. Default is 64<br>
 If your output looks less dense than original cloud, adjust grid size and packmagic values.
 Try to get good gridsize first, then start with packmagic=1, increase/adjust your gridsize until good density is reached,
 then if your colors are bleeding/overbright, start increasing packmagic value.
