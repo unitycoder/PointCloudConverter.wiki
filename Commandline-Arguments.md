@@ -16,7 +16,7 @@ Your output file or folder, default is the same folder as input file.
 Gridsize in meters, splits point cloud into tiles with this size. **v3 only**
 
 `-minpoints=1000`
-If tile has less points than this value, that tile is discarded. Good for removing tiles with stray points. Default is 1000 **v3 only**
+If tile has less points than this value, that tile is discarded. Good for removing tiles with stray points. Default is 500, minimum is 1 **v3 only**
 
 `-scale=0.1`
 Scale point cloud values into (Unity) Meters. Default is off
@@ -51,6 +51,9 @@ Randomize point indexes, to use Dynamic resolution. Default is true (Always enab
 
 `-offset=true`
 Automatic offset to near 0,0,0 (otherwise points are too far to display, enabled by default. It works by taking the first point coordinate and subtracting that from all point coordinates)
+*Offset now also accepts float values for X, Y, Z (original coordinate space and scale)
+`-offset:-10000.0,2555.123,0`
+
 
 `-?`
 Display help
