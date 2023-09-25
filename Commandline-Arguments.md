@@ -54,6 +54,9 @@ Automatic offset to near 0,0,0 (otherwise points are too far to display, enabled
 *Offset now also accepts float values for X, Y, Z (original coordinate space and scale)
 `-offset:-10000.0,2555.123,0`
 
+`-customintensityrange=false`
+Use 0-65535 intensity range, instead of 0-255
+
 
 `-?`
 Display help
