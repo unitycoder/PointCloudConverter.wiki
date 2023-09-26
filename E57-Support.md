@@ -1,0 +1,1 @@
+I have separate .e57 (alpha) converter available by request (until its ready to release)
