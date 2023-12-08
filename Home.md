@@ -2,7 +2,7 @@ Welcome to the PointCloudConverter wiki!
 
 ### Commandline
 - [Commandline arguments](https://github.com/unitycoder/PointCloudConverter/wiki/Commandline-Arguments)
-- Examples
+- [Examples](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Commandline-Tools#examples)
 
 ### GUI
 
