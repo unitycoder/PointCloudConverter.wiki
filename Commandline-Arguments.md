@@ -54,9 +54,14 @@ Automatic offset to near 0,0,0 (otherwise points are too far to display, enabled
 *Offset now also accepts float values for X, Y, Z (original coordinate space and scale)
 `-offset:-10000.0,2555.123,0`
 
-`-customintensityrange=false`
+`-customintensityrange=true`
 Use 0-65535 intensity range, instead of 0-255
 
+`-metadata=true`
+Reads LAS header (1.2 specification) metadata and saves into "output".json
+
+`-metadataonly=true`
+Skips processing clouds (points), and does the metadata import&export only
 
 `-?`
 Display help
