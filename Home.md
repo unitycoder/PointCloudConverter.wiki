@@ -7,7 +7,7 @@ Welcome to the PointCloudConverter wiki!
 ### GUI
 
 If you start exe without any arguments, it opens GUI
-![image](https://github.com/unitycoder/PointCloudConverter/assets/5438317/9529f86b-fc43-4179-b75e-1db9520576b8)
+![image](https://github.com/unitycoder/PointCloudConverter/assets/5438317/5f9d764e-ed80-49ee-ad5f-003cca765270)
 
 ### Input/Output
 
@@ -19,7 +19,7 @@ If you start exe without any arguments, it opens GUI
 ### Global Options
 
 - Read RGB: Reads RGB data
-- Read Intensity: Reads intensity values (gets converted as RGB)
+- Read Intensity: Reads intensity values (gets converted as RGB *unless you have Both RGB+INT enabled, then its saved as separate .int file OR if packed color is also enabled, then XYZ+RGB+INT data is packed in same values)
 - Auto-Offset: Automatically offset points nearer to 0,0,0 (otherwise points are too far to display, enabled by default. It works by taking point cloud bounds as offset)
 - Scale: Scale point cloud values (if your data is millimeters, then use 0.001 scale, to convert into (Unity) meters)
 - Swaps Z and Y: Unity Y is up and often scan data is Z up
@@ -30,6 +30,9 @@ If you start exe without any arguments, it opens GUI
 - Keep every Nth point: Can be used to reduce point counts
 - Maximum file count: When converting whole folder, can limit to first x files (good for testing settings first)
 - Randomize: Randomize point indexes, required for V3 tiles format and Dynamic resolution.
+- Open output folder: After processing, opens output folder in Explorer
+- Import metadata: Imports LAS (1.2) header metadata into JSON file (saves into output folder, outputfilename.json)
+- Read metadata only: If enabled with import metadata, then points are not processed, only reads and exports header data json)
 
 ### V2 & V3 options
 
@@ -40,4 +43,4 @@ If you start exe without any arguments, it opens GUI
 ### V3 options
 
 - Grid size: Splits point cloud into tiles with this size (in meters). If you have really dense cloud, you should try smaller values. If your cloud is really wide area, can try larger values. (so each tile is 20/50/100 meters). Tip: You don't want to have too many points (tens of millions) in single tile
-- If tile has less points than this value, that tile is discarded. Good for removing tiles with stray points
+- Minimum point count per tile: If tile has less points than this value, that tile is discarded. Good for removing tiles with stray points
