@@ -63,5 +63,12 @@ Reads LAS header (1.2 specification) metadata and saves into "output".json
 `-metadataonly=true`
 Skips processing clouds (points), and does the metadata import&export only
 
+`-averagetimestamp=true`
+Get average timestamp per tile (data is saved into pcroot file)
+
+`-checkoverlap=true`
+Calculate overlapping tiles (data is saved into pcroot file)
+
+
 `-?`
 Display help
