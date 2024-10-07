@@ -8,9 +8,10 @@ Visit: (link here)
 ## Quick Start
 - Once you have installed the plugin, you can select GLB Export format
 - ![GLB Export format in the dropdown menu](https://github.com/user-attachments/assets/02bbca58-23d5-41c1-ad3b-7a319d0b7eb2)
-- Select your LAZ source file
+- Select your LAZ source file (you can download sample file here: https://files.fm/u/658mgracwb )
 - Set output folder 
 - Adjust settings (Recommended to use: [x] Auto-Offset, to bring cloud near 0,0,0. [x] Swap Y and Z (because Unity Y is Up), [x] Invert is often required for LAZ to GLB files, otherwise point cloud is mirrored in X axis)
+- Make sure that [x] Split to grid is disabled, so that you get single file output
 - Optional: You can now save your settings into File for later Use, press Export Settings
 - Press Convert to begin processing
 - If you enabled [x] Open output folder, Explorer window is opened (so you can access file easily)
