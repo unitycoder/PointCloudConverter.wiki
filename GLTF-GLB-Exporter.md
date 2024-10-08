@@ -26,7 +26,8 @@ Visit: (link here)
 - ![](https://github.com/user-attachments/assets/0f3c5f97-6fa1-4fae-a785-22f2d1d8d910)
 
 ## Troubleshooting
-- ..
+### My glb cloud is split into multiple files?
+- Disable [ ] Use Grid (split to grid) option in converter
 
 ## Support
 - You can report or view open issues at https://github.com/unitycoder/PointCloudConverter/labels/GLTF%2FGLB (using GLTF label, if its specific to this plugin. Or see all issues, if issue is related to main converter)
