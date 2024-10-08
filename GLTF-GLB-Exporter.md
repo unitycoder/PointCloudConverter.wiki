@@ -22,6 +22,8 @@ Visit: (link here)
 - Download your GLB plugin (you'll receive link in your email after purchase), unzip it
 - Place dll files into "PointCloudConverterX64/plugins/" (if plugins folder doesn't exists, create it where your pointcloudconverter.exe is)
 - ![](https://github.com/user-attachments/assets/7463b691-a993-4889-a9c0-338c2032f0d9)
+- You can browse that folder from this button in GUI:
+- ![](https://github.com/user-attachments/assets/0f3c5f97-6fa1-4fae-a785-22f2d1d8d910)
 
 ## Troubleshooting
 - ..
