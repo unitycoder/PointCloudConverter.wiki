@@ -30,8 +30,8 @@ Visit: (link here)
 - Or use GUI to setup correct settings and press "Get Arguments" (to get ready to use commandline args)
 - Or run: pointcloudconverter.exe -? to get help output
 - GLTF specific arguments are:
-- `-exportformat=glb`
-- `-usegrid=true` *if you want to split cloud(s) into multiple files
+    - `-exportformat=glb`
+    - `-usegrid=true` *if you want to split cloud(s) into multiple files
 
 ## Troubleshooting
 ### My glb cloud is split into multiple files?
