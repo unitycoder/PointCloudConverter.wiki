@@ -25,6 +25,14 @@ Visit: (link here)
 - You can browse that folder from this button in GUI:
 - ![](https://github.com/user-attachments/assets/0f3c5f97-6fa1-4fae-a785-22f2d1d8d910)
 
+## Using Commandline
+- Check main converter commandline arguments: https://github.com/unitycoder/PointCloudConverter/wiki/Commandline-Arguments
+- Or use GUI to setup correct settings and press "Get Arguments" (to get ready to use commandline args)
+- Or run: pointcloudconverter.exe -? to get help output
+- GLTF specific arguments are:
+- `-exportformat=glb`
+- `-usegrid=true` *if you want to split cloud(s) into multiple files
+
 ## Troubleshooting
 ### My glb cloud is split into multiple files?
 - Disable [ ] Use Grid (split to grid) option in converter
