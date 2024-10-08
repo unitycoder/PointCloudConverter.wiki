@@ -49,13 +49,19 @@ For batch processing, parse only this many files. (good for testing batch proces
 `-randomize=true`
 Randomize point indexes, to use Dynamic resolution. Default is true (Always enabled for v3)
 
+`-seed=42`
+Set random seed for point randomization. Default is some random value.
+
+`-json=false`
+Output console log in JSON format. Default is false.
+
 `-offset=true`
 Automatic offset to near 0,0,0 (otherwise points are too far to display, enabled by default. It works by taking the first point coordinate and subtracting that from all point coordinates)
 *Offset now also accepts float values for X, Y, Z (original coordinate space and scale)
 `-offset:-10000.0,2555.123,0`
 
-`-customintensityrange=true`
-Use 0-65535 intensity range, instead of 0-255
+`-customintensityrange=false`
+Use custom intensity range (0-65535) instead of 0-255. Default is false
 
 `-metadata=true`
 Reads LAS header (1.2 specification) metadata and saves into "output".json
@@ -69,6 +75,14 @@ Get average timestamp per tile (data is saved into pcroot file)
 `-checkoverlap=true`
 Calculate overlapping tiles (data is saved into pcroot file)
 
+`-config=filename.txt`
+Load arguments from text file (easier to handle separate settings for different projects)
+
+`-usegrid=true`
+Splits point cloud to grid (multiple files). Required for V3 format (automatically enabled if its off). Default is true for v3
+
+`-offsetmode=min`
+Get auto-offset bounds, min=min from all bounds, legacy= first cloud min bounds. Default is min.
 
 `-?`
 Display help
