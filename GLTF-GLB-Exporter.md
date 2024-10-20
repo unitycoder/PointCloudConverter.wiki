@@ -16,7 +16,7 @@ Visit: (link here)
     - [ x ] Invert X is often required for LAZ to GLB files, otherwise point cloud is mirrored in X axis
 - For most clouds, you want [x] Split to grid is disabled, so that you get single file output
 - Optional: You can now save your settings into File for later Use, press Export Settings
-- Press Convert to begin processing
+- Press **Convert **to begin processing
 - If you enabled [x] Open output folder, Explorer window is opened (so you can access file easily)
 
 ![](https://github.com/user-attachments/assets/f3fcc09b-0b21-4e0b-ad1c-0d0c6bb6e234)
