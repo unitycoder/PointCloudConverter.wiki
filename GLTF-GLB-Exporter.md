@@ -6,7 +6,7 @@ GLTF/GLB Exporter is available as a separate plugin for PointCloudConverter<br>
 Visit: (link here)
 
 ## Quick Start
-- Once you have installed the plugin, you can select GLB Export format
+- Once you have installed the converter plugin, you can select GLB Export format
 - ![GLB Export format in the dropdown menu](https://github.com/user-attachments/assets/02bbca58-23d5-41c1-ad3b-7a319d0b7eb2)
 - Select your LAZ source file (you can download sample file here: https://files.fm/u/658mgracwb )
 - Set output folder 
@@ -22,8 +22,9 @@ Visit: (link here)
 ![](https://github.com/user-attachments/assets/f3fcc09b-0b21-4e0b-ad1c-0d0c6bb6e234)
 
 ## Installation
-- Download your GLB plugin (you'll receive link in your email after purchase), unzip it
-- Place dll files into "**PointCloudConverterX64/plugins/**" (if plugins folder doesn't exists, create it to your pointcloudconverter folder)
+- Download main Converter (if you don't already have it) https://github.com/unitycoder/PointCloudConverter/releases )
+- Download your GLB plugin (you'll receive serial code & link in your email after purchase), unzip it
+- Place unzipped files into "**PointCloudConverterX64/plugins/**" (if plugins folder doesn't exists, create it to your pointcloudconverter folder)
 - ![](https://github.com/user-attachments/assets/7463b691-a993-4889-a9c0-338c2032f0d9)
 - You can browse that folder from this button in GUI:
 - ![](https://github.com/user-attachments/assets/0f3c5f97-6fa1-4fae-a785-22f2d1d8d910)
