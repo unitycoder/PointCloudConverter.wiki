@@ -15,7 +15,7 @@
 <hr>
 
 ### Purchase
-GLTF/GLB Exporter is available as a separate plugin for PointCloudConverter<br>
+GLTF/GLB Exporter is available as a separate plugin for PointCloudConverter (this current repo)<br>
 Visit: [https://las2gltf.kelobyte.fi](https://las2gltf.kelobyte.fi/)
 
 ## Quick Start
