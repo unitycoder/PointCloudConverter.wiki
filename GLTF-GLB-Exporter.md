@@ -37,7 +37,7 @@ Visit: (link here)
 ## Installation
 - Download main Converter (if you don't already have it) https://github.com/unitycoder/PointCloudConverter/releases ) **Important: Use release "106" or later!**
 - Download your GLB plugin (you'll receive serial code & link in your email after purchase), unzip it
-- Place unzipped files into "**PointCloudConverterX64/plugins/**" (if plugins folder doesn't exists, create it to your pointcloudconverter folder)
+- Place unzipped files into "**PointCloudConverterX64/plugins/**" (if plugins folder doesn't exists, create it under pointcloudconverter folder)
 - ![](https://github.com/user-attachments/assets/7463b691-a993-4889-a9c0-338c2032f0d9)
 - You can browse that folder from this button in GUI:
 - ![](https://github.com/user-attachments/assets/0f3c5f97-6fa1-4fae-a785-22f2d1d8d910)
