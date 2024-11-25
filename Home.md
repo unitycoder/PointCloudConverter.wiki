@@ -16,10 +16,11 @@ If you start exe without any arguments, it opens GUI
 - Input format: LAS (includes LAZ also), no other formats at the moment. *Custom E57 converter is available by request for PointCloud plugin owners.
 - Output: Converted file, usually this is saved into unity project Assets/StreamingAssets/
 - Export format: UCPC (v2), PCROOT (v3). See formats: https://github.com/unitycoder/UnityPointCloudViewer/wiki/Compare-Formats
+- "..." button: Browser Export plugins folder (only [GLTF](https://github.com/unitycoder/PointCloudConverter/wiki/GLTF-GLB-Exporter) plugin is currently available)
 
 ### Global Options
 
-- Read RGB: Reads RGB data
+- Read RGB: Reads (and outputs) RGB data
 - Read Intensity: Reads intensity values (gets converted as RGB *unless you have Both RGB+INT enabled, then its saved as separate .int file OR if packed color is also enabled, then XYZ+RGB+INT data is packed in same values)
 - Auto-Offset: Automatically offset points nearer to 0,0,0 (otherwise points are too far to display, enabled by default. It works by taking point cloud bounds as offset)
 - Scale: Scale point cloud values (if your data is millimeters, then use 0.001 scale, to convert into (Unity) meters)
@@ -34,6 +35,7 @@ If you start exe without any arguments, it opens GUI
 - Open output folder: After processing, opens output folder in Explorer
 - Import metadata: Imports LAS (1.2) header metadata into JSON file (saves into output folder, outputfilename.json)
 - Read metadata only: If enabled with import metadata, then points are not processed, only reads and exports header data json)
+- Use random seed: If you want to use same random seed (mainly for debugging)
 
 ### V2 & V3 options
 
@@ -43,8 +45,13 @@ If you start exe without any arguments, it opens GUI
 
 ### V3 options
 
-- Grid size: Splits point cloud into tiles with this size (in meters). If you have really dense cloud, you should try smaller values. If your cloud is really wide area, can try larger values. (so each tile is 20/50/100 meters). Tip: You don't want to have too many points (tens of millions) in single tile
 - Minimum point count per tile: If tile has less points than this value, that tile is discarded. Good for removing tiles with stray points
+- Get Average timestamp per Tile: Calculates averaged scan timestamp from all points in that tile (data is saved into pcroot file)
+- Calculate overlapping tiles: Calculate overlapping tiles (data is saved into pcroot file, can be used to remove overlapping tiles)
+
+### Shared options
+- Grid size: Splits point cloud into tiles with this size (in meters). If you have really dense cloud, you should try smaller values. If your cloud is really wide area, can try larger values. (so each tile is 20/50/100 meters). Tip: You don't want to have too many points (tens of millions) in single tile
+
 
 ### Videos
 - How to [download & run point cloud converter](https://www.youtube.com/watch?v=pQ47BcON25M) (youtube)
