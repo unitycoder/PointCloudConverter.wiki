@@ -8,7 +8,7 @@ Welcome to the PointCloudConverter wiki!
 ### GUI
 
 If you start exe without any arguments, it opens GUI
-![image](https://github.com/unitycoder/PointCloudConverter/assets/5438317/5f9d764e-ed80-49ee-ad5f-003cca765270)
+![image](https://github.com/user-attachments/assets/ccebd700-5640-44b4-9aba-8777e0cd2baa)
 
 ### Input/Output
 
