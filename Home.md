@@ -3,6 +3,7 @@ Welcome to the PointCloudConverter wiki!
 ### Commandline
 - [Commandline arguments](https://github.com/unitycoder/PointCloudConverter/wiki/Commandline-Arguments)
 - [Examples](https://github.com/unitycoder/UnityPointCloudViewer/wiki/Commandline-Tools#examples) (in point cloud viewer wiki)
+- [Videos](#Videos)
 
 ### GUI
 
@@ -44,3 +45,6 @@ If you start exe without any arguments, it opens GUI
 
 - Grid size: Splits point cloud into tiles with this size (in meters). If you have really dense cloud, you should try smaller values. If your cloud is really wide area, can try larger values. (so each tile is 20/50/100 meters). Tip: You don't want to have too many points (tens of millions) in single tile
 - Minimum point count per tile: If tile has less points than this value, that tile is discarded. Good for removing tiles with stray points
+
+### Videos
+- [Converting LAZ file ](https://www.youtube.com/watch?v=nVFSFTyQhp8) tutorial (youtube) 
