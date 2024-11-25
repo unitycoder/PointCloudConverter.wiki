@@ -16,7 +16,7 @@ If you start exe without any arguments, it opens GUI
 - Input format: LAS (includes LAZ also), no other formats at the moment. *Custom E57 converter is available by request for PointCloud plugin owners.
 - Output: Converted file, usually this is saved into unity project Assets/StreamingAssets/
 - Export format: UCPC (v2), PCROOT (v3). See formats: https://github.com/unitycoder/UnityPointCloudViewer/wiki/Compare-Formats
-- "..." button: Browser Export plugins folder (only [GLTF](https://github.com/unitycoder/PointCloudConverter/wiki/GLTF-GLB-Exporter) plugin is currently available)
+- "..." button: Browse Export plugins folder (only [GLTF](https://github.com/unitycoder/PointCloudConverter/wiki/GLTF-GLB-Exporter) plugin is currently available)
 
 ### Global Options
 
