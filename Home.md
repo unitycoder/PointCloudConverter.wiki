@@ -47,4 +47,5 @@ If you start exe without any arguments, it opens GUI
 - Minimum point count per tile: If tile has less points than this value, that tile is discarded. Good for removing tiles with stray points
 
 ### Videos
-- [Converting LAZ file ](https://www.youtube.com/watch?v=nVFSFTyQhp8) tutorial (youtube) 
+- How to [download & run point cloud converter](https://www.youtube.com/watch?v=pQ47BcON25M) (youtube)
+- [Converting LAZ file ](https://www.youtube.com/watch?v=nVFSFTyQhp8) tutorial (youtube)
