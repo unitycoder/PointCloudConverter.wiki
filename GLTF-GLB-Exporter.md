@@ -36,7 +36,7 @@ Visit: [https://las2gltf.kelobyte.fi](https://las2gltf.kelobyte.fi/) *50% discou
 
 ## Installation
 - Download main Converter (if you don't already have it) https://github.com/unitycoder/PointCloudConverter/releases ) **Important: Use release "106" or later!**
-- Download your GLB plugin (you'll receive serial code & link in your email after purchase), unzip it
+- Download your GLB plugin (you'll receive serial code & download site link in your email after purchase), unzip it. *Download link: https://las2gltf.kelobyte.fi/download/
 - Place unzipped files into "**PointCloudConverterX64/plugins/**" (if plugins folder doesn't exists, create it under pointcloudconverter folder)
 - ![](https://github.com/user-attachments/assets/7463b691-a993-4889-a9c0-338c2032f0d9)
 - You can browse that folder from this button in GUI:
