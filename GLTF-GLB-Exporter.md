@@ -70,7 +70,7 @@ Visit: [https://las2gltf.kelobyte.fi](https://las2gltf.kelobyte.fi/) *50% discou
 
 ## Support
 - You can report or view open issues at https://github.com/unitycoder/PointCloudConverter/labels/GLTF%2FGLB (using GLTF label, if its specific to this plugin. Or see all issues, if issue is related to main converter)
-- Email support : (..link here..)
+- Email support : support @ kelobyte . fi
 
 ## FAQ
 
