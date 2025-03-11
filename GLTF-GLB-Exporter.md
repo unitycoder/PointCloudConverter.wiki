@@ -79,3 +79,7 @@ Visit: [https://las2gltf.kelobyte.fi](https://las2gltf.kelobyte.fi/) *50% discou
 
 ### Does it have GUI or Commandline?
 - Both, if you run exe without arguments, it opens the GUI.
+
+### I want to request new features
+- Comment here https://github.com/unitycoder/PointCloudConverter/issues/45
+- Or request by support email
