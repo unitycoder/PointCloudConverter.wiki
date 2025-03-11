@@ -4,15 +4,26 @@
 
 ## CONTENTS
 
-- [Purchase](#)
-- [Quick Start](https://github.com/unitycoder/PointCloudConverter/wiki/GLTF-GLB-Exporter#quick-start)
-- [Installation](https://github.com/unitycoder/PointCloudConverter/wiki/GLTF-GLB-Exporter#installation)
-- [Using Commandline](https://github.com/unitycoder/PointCloudConverter/wiki/GLTF-GLB-Exporter#using-commandline)
-- [Troubleshooting](https://github.com/unitycoder/PointCloudConverter/wiki/GLTF-GLB-Exporter#troubleshooting)
-- [Support](https://github.com/unitycoder/PointCloudConverter/wiki/GLTF-GLB-Exporter#support)
-- [FAQ](https://github.com/unitycoder/PointCloudConverter/wiki/GLTF-GLB-Exporter#faq)
+- [Features](#features)
+- [Purchase](#purchase)
+- [Quick Start](#quick-start)
+- [Installation](#installation)
+- [Using Commandline](#using-commandline)
+- [Troubleshooting](#troubleshooting)
+- [Support](#support)
+- [FAQ](#faq)
 
 <hr>
+
+### Features
+- Easily convert LAS/LAZ files into GLB (GLTF) format
+- Use GUI or command line to convert (hybrid application)
+- Batch processing with multi-threading
+- Additional options for point cloud filtering, scaling, swapping y-z axis, splitting to smaller files and more
+- Supports LAS 1.0 to 1.4
+- RGB colors : read point cloud RGB colors
+- Intensity color : read point cloud intensity colors (only RGB or Intensity, not both at the same time)
+- LAZ header metadata : Exports LAZ header metadata into additional JSON file
 
 ### Purchase
 GLTF/GLB Exporter is available as a separate plugin for PointCloudConverter (this current repo)<br>
