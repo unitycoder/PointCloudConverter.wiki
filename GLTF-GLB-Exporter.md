@@ -9,6 +9,7 @@
 - [Quick Start](#quick-start)
 - [Installation](#installation)
 - [Using Commandline](#using-commandline)
+- [Limitations](#limitations)
 - [Troubleshooting](#troubleshooting)
 - [Support](#support)
 - [FAQ](#faq)
@@ -60,6 +61,9 @@ Visit: [https://las2gltf.kelobyte.fi](https://las2gltf.kelobyte.fi/) *50% discou
 - GLTF specific arguments are:
     - `-exportformat=glb`
     - `-usegrid=true` *if you want to split cloud(s) into multiple files
+
+### Limitations
+- Really large files cannot be converted as single glb files (tested: 2.8gb laz file works, 3.8gb laz file doesn't work, need to use split to grid to output multiple files)
 
 ## Troubleshooting
 ### Conversion runs successfully, but there is not output
