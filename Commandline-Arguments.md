@@ -43,6 +43,9 @@ Skip every Nth point (to reduce point count). Default is off
 `-keep=10`
 Keep only every Nth point  (to reduce point count). Default is off
 
+`-filter=0.5`
+Keep only first point within this distance on world grid (In Unity units). Default is off
+
 `-maxfiles=5`
 For batch processing, parse only this many files. (good for testing batch processing first with few files). Default is parse all found files
 
@@ -83,6 +86,10 @@ Splits point cloud to grid (multiple files). Required for V3 format (automatical
 
 `-offsetmode=min`
 Get auto-offset bounds, min=min from all bounds, legacy= first cloud min bounds. Default is min.
+
+`-classification=true`
+Import classification data. Default is false.
+
 
 `-?`
 Display help
