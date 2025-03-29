@@ -23,7 +23,7 @@
 - Additional options for point cloud filtering, scaling, swapping y-z axis, splitting to smaller files and more
 - Supports LAS 1.0 to 1.4
 - RGB colors : read point cloud RGB colors
-- Intensity color : read point cloud intensity colors (only RGB or Intensity, not both at the same time)
+- Intensity or Classification color : read point cloud intensity/classification colors (only RGB or Intensity or Classification, not both at the same time currently)
 - LAZ header metadata : Exports LAZ header metadata into additional JSON file
 
 ### Purchase
