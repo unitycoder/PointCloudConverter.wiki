@@ -1,1 +1,5 @@
-I have separate .e57 (alpha) converter available by request (until its ready to release)
+Experimental E57 support is now available (Release 134 and later).
+
+[https://github.com/unitycoder/PointCloudConverter/releases](https://github.com/unitycoder/PointCloudConverter/releases)
+
+*Not all features are yet tested.
