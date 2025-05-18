@@ -87,3 +87,10 @@ Visit: [https://las2gltf.kelobyte.fi](https://las2gltf.kelobyte.fi/) *50% discou
 ### I want to request new features
 - Comment here https://github.com/unitycoder/PointCloudConverter/issues/45
 - Or request by support email
+
+### How get point cloud colors in Blender?
+- Use plugin (if doesnt work otherwise)
+- Setup Shader (to use color attribute)
+![image](https://github.com/user-attachments/assets/e3452f1a-6613-4e0c-babf-0f682492f965)
+- Setup Geometry node (to render vertices as points)
+![image](https://github.com/user-attachments/assets/a319aae4-59ff-4960-b9f3-9222adbbe929)
