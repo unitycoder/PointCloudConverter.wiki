@@ -53,6 +53,7 @@ Visit: [https://las2gltf.kelobyte.fi](https://las2gltf.kelobyte.fi/) *50% discou
 - ![](https://github.com/user-attachments/assets/7463b691-a993-4889-a9c0-338c2032f0d9)
 - You can browse that folder from this button in GUI:
 - ![](https://github.com/user-attachments/assets/0f3c5f97-6fa1-4fae-a785-22f2d1d8d910)
+- Video of purchase, installation and basic conversion https://www.youtube.com/watch?v=K9sPYtoOEz8
 
 ## Using Commandline
 - Check main converter commandline arguments: https://github.com/unitycoder/PointCloudConverter/wiki/Commandline-Arguments
