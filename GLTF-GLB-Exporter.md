@@ -70,6 +70,9 @@ Visit: [https://las2gltf.kelobyte.fi](https://las2gltf.kelobyte.fi/) *50% discou
 ### Conversion runs successfully, but there is not output
 - Your LAZ file is probably too large. Use [x] Split to grid to output multiple files
 
+### GLTF point cloud color is brighter/lighter than original data
+- enable srgb to convert color space (or use -srgb=true from commandline
+
 ### My glb cloud is split into multiple files?
 - Disable [ ] Use Grid (split to grid) option in converter
 
