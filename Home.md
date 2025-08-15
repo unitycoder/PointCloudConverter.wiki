@@ -31,9 +31,15 @@ If you start exe without any arguments, it opens GUI
 - **Invert X**: Use this if you data is wrongly mirrored on X axis in unity *Usually needed when exporting GLTF files?  
 - **Invert Z**: Use this if you data is wrongly mirrored on Z axis in unity  
 - **Maximum import point count**: Can use this to test with smaller point amount first. (faster to iterate)  
-- **Skip every Nth point**: Can be used to reduce point counts  
-- **Keep every Nth point**: Can be used to reduce point counts  
-- **Filter by distance**: Keeps only 1 point within this range (in imaginary 3D grid)  
+- **Skip every Nth point**: Can be used to reduce point counts
+    - With value 3, it would skip every 3rd line
+    - <img width="366" height="154" alt="image" src="https://github.com/user-attachments/assets/046152af-58e4-46a6-b88b-d9b3d238cf0d" />
+- **Keep every Nth point**: Can be used to reduce point counts
+    - With value 3, it would only keep every 3rd line
+    - <img width="358" height="123" alt="image" src="https://github.com/user-attachments/assets/d4ef251e-60ec-4b65-b5da-e7d3ad7ead31" />
+- **Filter by distance**: Keeps only 1 point within given range (in meters) (in imaginary 3D grid)
+    - With value 1, it would only keep the FIRST encountered point per 1x1x1 grid cell
+    - <img width="76" height="51" alt="image" src="https://github.com/user-attachments/assets/a9f88c76-b1a2-419a-9505-4b40d5833fa3" />
 - **Maximum file count**: When converting whole folder, can limit to first x files (good for testing settings first)  
 - **Randomize**: Randomize point indexes, required for V3 tiles format and Dynamic resolution.  
 - **Open output folder**: After processing, opens output folder in Explorer  
