@@ -23,7 +23,8 @@ If you start exe without any arguments, it opens GUI
 - **Read RGB**: Reads (and outputs) RGB data  
 - **Read Intensity**: Reads intensity values (gets converted as RGB *unless you have Both RGB+INT enabled, then its saved as separate .int file OR if packed color is also enabled, then XYZ+RGB+INT data is packed in same values)  
 - **Read Classification**: Reads LAS Classification value (can be packed into XYZ+RGB+INT+CLASS)  
-- **Auto-Offset**: Automatically offset points nearer to 0,0,0 (otherwise points are too far to display, enabled by default. It works by taking point cloud bounds as offset)  
+- **Auto-Offset**: Automatically offset points nearer to 0,0,0 (otherwise points are too far to display in Unity. It works by taking point cloud bounds as offset or using first point as a offset distance)  
+- **Auto-Offset mode**: Takes offset value from: "min"=min from all bounds, "legacy"=first cloud min bound
 - **Manual Offset**: Offset cloud x,y,z coordinates by this value (this is done after x,y,z flips)  
 - **Scale**: Scale point cloud values (if your data is millimeters, then use 0.001 scale, to convert into (Unity) meters)  
 - **Swaps Z and Y**: Unity Y is up and often scan data is Z up  
