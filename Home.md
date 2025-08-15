@@ -31,7 +31,7 @@ If you start exe without any arguments, it opens GUI
     - <img width="275" height="92" alt="image" src="https://github.com/user-attachments/assets/dad3e22b-5ba8-4d5e-a09a-fce3f06e7b30" />
 - **Invert X**: Use this if you data is wrongly mirrored on X axis in unity *Usually needed when exporting GLTF files?  
 - **Invert Z**: Use this if you data is wrongly mirrored on Z axis in unity  
-- **Maximum import point count**: Can use this to test with smaller point amount first. (faster to iterate)  
+- **Maximum import point count**: Stops importing after this many points. Can use this to test with smaller point amount first. (faster to iterate)  
 - **Skip every Nth point**: Can be used to reduce point counts
     - With value 3, it would skip every 3rd line
     - <img width="366" height="154" alt="image" src="https://github.com/user-attachments/assets/046152af-58e4-46a6-b88b-d9b3d238cf0d" />
