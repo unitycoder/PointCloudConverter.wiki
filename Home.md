@@ -56,9 +56,13 @@ If you start exe without any arguments, it opens GUI
 - **Get Average timestamp per Tile**: Calculates averaged scan timestamp from all points in that tile (data is saved into pcroot file)  
 - **Calculate overlapping tiles**: Calculate overlapping tiles (data is saved into pcroot file, can be used to remove overlapping tiles)
 
-### GLTF Options
+### Shared options
 
 - **Grid size**: Splits point cloud into tiles with this size (in meters). If you have really dense cloud, you should try smaller values. If your cloud is really wide area, can try larger values. (so each tile is 20/50/100 meters). Tip: You don't want to have too many points (tens of millions) in single tile
+
+### GLTF Options
+
+- **Use grid (split to grid)**: If enabled, uses the same splitting method as V3 tiles
 
 ### Videos
 - How to [download & run point cloud converter](https://www.youtube.com/watch?v=pQ47BcON25M) (youtube)  
