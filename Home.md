@@ -27,7 +27,8 @@ If you start exe without any arguments, it opens GUI
 - **Auto-Offset mode**: Takes offset value from: "min"=min from all bounds, "legacy"=first cloud min bound
 - **Manual Offset**: Offset cloud x,y,z coordinates by this value (this is done after x,y,z flips)  
 - **Scale**: Scale point cloud values (if your data is millimeters, then use 0.001 scale, to convert into (Unity) meters)  
-- **Swaps Z and Y**: Unity Y is up and often scan data is Z up  
+- **Swaps Z and Y**: Unity Y is up and often scan data is Z up
+    - <img width="275" height="92" alt="image" src="https://github.com/user-attachments/assets/dad3e22b-5ba8-4d5e-a09a-fce3f06e7b30" />
 - **Invert X**: Use this if you data is wrongly mirrored on X axis in unity *Usually needed when exporting GLTF files?  
 - **Invert Z**: Use this if you data is wrongly mirrored on Z axis in unity  
 - **Maximum import point count**: Can use this to test with smaller point amount first. (faster to iterate)  
@@ -41,7 +42,7 @@ If you start exe without any arguments, it opens GUI
     - With value 1, it would only keep the FIRST encountered point per 1x1x1 grid cell
     - <img width="76" height="51" alt="image" src="https://github.com/user-attachments/assets/a9f88c76-b1a2-419a-9505-4b40d5833fa3" />
 - **Maximum file count**: When converting whole folder, can limit to first x files (good for testing settings first)  
-- **Randomize**: Randomize point indexes, required for V3 tiles format and Dynamic resolution.  
+- **Randomize**: Randomize point indexes, required for V3 tiles format and Dynamic resolution to hide points randomly per tile, otherwise your tiles would appear broken (big chunks would disappear, since points are in scanning order)  
 - **Open output folder**: After processing, opens output folder in Explorer  
 - **Import metadata**: Imports LAS (1.2) header metadata into JSON file (saves into output folder, outputfilename.json)  
 - **Read metadata only**: If enabled with import metadata, then points are not processed, only reads and exports header data json)  
