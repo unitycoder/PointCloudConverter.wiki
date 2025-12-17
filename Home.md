@@ -8,7 +8,8 @@ Welcome to the PointCloudConverter wiki!
 ### GUI
 
 If you start exe without any arguments, it opens GUI  
-![image](https://github.com/user-attachments/assets/52b9cbd2-1882-41ba-8b56-2eb57b16c68d)
+<img width="926" height="730" alt="image" src="https://github.com/user-attachments/assets/64f7379e-b72f-47f1-977d-221bac76ca21" />
+
 
 ### Input/Output
 
@@ -63,6 +64,7 @@ If you start exe without any arguments, it opens GUI
 - **Minimum point count per tile**: If tile has less points than this value, that tile is discarded. Good for removing tiles with stray points  
 - **Get Average timestamp per Tile**: Calculates averaged scan timestamp from all points in that tile (data is saved into pcroot file)  
 - **Calculate overlapping tiles**: Calculate overlapping tiles (data is saved into pcroot file, can be used to remove overlapping tiles)
+- **Memory Limit**: Limit maximum memory usage per thread (PCROOT only). Default is maximum available Per Thread. (if not enabled)
 
 ### Shared options
 
