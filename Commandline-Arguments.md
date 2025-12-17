@@ -90,6 +90,12 @@ Get auto-offset bounds, min=min from all bounds, legacy= first cloud min bounds.
 `-classification=true`
 Import classification data. Default is false.
 
+`-threadmemgb=4`
+Limit maximum memory usage per thread (PCROOT only). Default is maximum available Per Thread
+
+`-srgb=false`
+Convert raw sRGB values to Linear RGB. Default is false, enable this is your model seems too bright (often happens in GLTF files?)
+
 
 `-?`
 Display help
